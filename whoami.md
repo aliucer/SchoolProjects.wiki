@@ -1,5 +1,6 @@
 
-![76652296](https://user-images.githubusercontent.com/76652296/223126807-6bcad13f-6a19-4f69-8d1e-fcb68e7c191e.jpg)
+![76652296](https://user-images.githubusercontent.com/76652296/223128644-9f39caf2-d80b-4490-b18e-90cb6432b6c5.png)
+
 
 # **About Me**
 
